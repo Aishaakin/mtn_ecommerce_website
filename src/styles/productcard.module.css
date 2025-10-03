@@ -1,0 +1,132 @@
+.productCard {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+  /* height: 100%; */
+  text-align: center;
+}
+
+.productCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  border-color: #ffcc00;
+}
+
+.productImage {
+  width: 100%;
+  height: 150px; /* Smaller image height */
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  background: #f8f9fa;
+  padding: 0.5rem;
+}
+
+.productName {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+  min-height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.productDescription {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+  flex-grow: 1;
+  min-height: 2.5rem;
+}
+
+.productPrice {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ff9900;
+  margin-bottom: 1rem;
+}
+
+.addToCartBtn {
+  background: linear-gradient(135deg, #ffcc00 0%, #ff9900 100%);
+  color: #000;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.addToCartBtn:hover {
+  background: linear-gradient(135deg, #ff9900 0%, #ff6600 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 153, 0, 0.3);
+}
+
+.addToCartBtn:active {
+  transform: translateY(0);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .productCard {
+    padding: 1rem;
+  }
+
+  .productImage {
+    height: 130px;
+  }
+
+  .productName {
+    font-size: 1.1rem;
+    min-height: 2.6rem;
+  }
+
+  .productDescription {
+    font-size: 0.85rem;
+    min-height: 2.2rem;
+  }
+
+  .productPrice {
+    font-size: 1.3rem;
+  }
+
+  .addToCartBtn {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .productImage {
+    height: 120px;
+  }
+
+  .productName {
+    font-size: 1rem;
+    min-height: 2.4rem;
+  }
+
+  .productDescription {
+    font-size: 0.8rem;
+    min-height: 2rem;
+  }
+
+  .addToCartBtn {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
+}
